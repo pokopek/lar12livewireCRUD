@@ -83,11 +83,4 @@ new class extends Component {
             <flux:text class="text-zinc-90 dark:text-white">Apakah Anda yakin ingin menghapus data pegawai ini?</flux:text>
 
 {{--footer--}}
-        <div class="flex items-center justify-end gap-3 pt-4 border-t border-zinc-200 dark:border-zinc-600">
-            <flux:modal.close>
-                <flux:button variant="primary" >Batal</flux:button>
-            </flux:modal.close>
-            <flux:button variant="danger"  wire:click="deletePegawai">Hapus</flux:button>
-        </div>
-    </flux:modal> 
-</div>
+        
