@@ -29,6 +29,7 @@ new #[Title('Pegawai')] class extends Component
 };
 ?>
 
+
 <div class="max-w-7xl mx-auto space-y-7">
     <flux:heading size="xl" class="text-white">Data Pegawai</flux:heading>
     <flux:subheading class="text-white">Kelola data pegawai dengan mudah dan efisien.</flux:subheading>
@@ -41,6 +42,20 @@ new #[Title('Pegawai')] class extends Component
     {{-- <livewire:pegawai.delete /> --}}
     <x-flash-message />
 
+<<<<<<< HEAD
+=======
+    <div class="flex  items-center">
+      <flux:heading size="sm">Data Pegawai</flux:heading>
+
+      <flux:input
+        wire:model.live.debounce.500ms="search"
+        placeholder="Cari nama / alamat..."
+        class="ml-auto max-w-xs" />
+
+    </div>
+
+
+>>>>>>> 9ae5d85 ( menambahkan dropdown)
 
 
     <div class="overflow-x-auto">

@@ -15,8 +15,11 @@
                     <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
                         {{ __('Dashboard') }}
                     </flux:sidebar.item>
-                    <flux:sidebar.item icon="home" :href="route('pegawai')" :current="request()->routeIs('pegawai')" wire:navigate>
+                    <flux:sidebar.item icon="user" :href="route('pegawai')" :current="request()->routeIs('pegawai')" wire:navigate>
                         {{ __('Pegawai') }}
+                    </flux:sidebar.item>
+                    <flux:sidebar.item icon="arrow-down" :href="route('product')" :current="request()->routeIs('product')" wire:navigate>
+                        {{ __('Product') }}
                     </flux:sidebar.item>
                 </flux:sidebar.group>
             </flux:sidebar.nav>

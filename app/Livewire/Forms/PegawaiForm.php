@@ -19,7 +19,7 @@ class PegawaiForm extends Form
     protected function rules()
     {
         return [
-            'nama_pegawai'   => 'required|string|max:255',Rule::unique('pegawai', 'nama_pegawai')->ignore($this->pegwai).
+            'nama_pegawai'   => 'required|string|max:255',
             'alamat'         => 'required|string|max:255',
             'umur'           => 'required|integer|min:0|max:150',
             'tanggal_lahir'  => 'required|date',
